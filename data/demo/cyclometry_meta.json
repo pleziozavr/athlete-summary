@@ -1,0 +1,13 @@
+{
+  "source": "cyclometry",
+  "start_date": "2026-09-21",
+  "end_date": "2026-11-22",
+  "workouts": 71,
+  "days": 63,
+  "recommendation": {
+    "tsbIntensity": "MODERATE",
+    "intensity": "MODERATE",
+    "reason": null
+  },
+  "exported_at": "2026-11-23T07:00:00"
+}

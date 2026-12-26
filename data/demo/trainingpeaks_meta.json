@@ -1,0 +1,10 @@
+{
+  "source": "trainingpeaks",
+  "account": "demo",
+  "athlete_id": null,
+  "start_date": "2026-09-21",
+  "end_date": "2026-11-22",
+  "workouts": 75,
+  "days": 63,
+  "exported_at": "2026-11-23T07:00:00"
+}
